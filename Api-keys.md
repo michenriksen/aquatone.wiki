@@ -1,4 +1,4 @@
-The content of ~/aquatone/.keys.yml should look something like this: 
+The content of ~/aquatone/.keys.yml should look something like this. Without the %% : 
 
 `shodan: %APIKEY%` <br>
 `passivetotal_key: %EMAIL%`  <br>
@@ -8,3 +8,4 @@ The content of ~/aquatone/.keys.yml should look something like this:
 `riddler_username: %EMAIL%` <br>
 `riddler_password: %ACCOUNT PASSWORD%` <br>
 `virustotal: %APIKEY%` <br>
+
