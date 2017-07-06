@@ -1,10 +1,10 @@
 The content of ~/aquatone/.keys.yml should look something like this: 
 
-> shodan: %APIKEY%
-> passivetotal_key: %EMAIL% 
-> passivetotal_secret: %SECRET%
-> censys_id: %ID%
-> censys_secret: %SECRET%
-> riddler_username: %EMAIL%
-> riddler_password: %ACCOUNT PASSWORD%
-> virustotal: %APIKEY%
+> shodan: %APIKEY% <br>
+> passivetotal_key: %EMAIL%  <br>
+> passivetotal_secret: %SECRET% <br>
+> censys_id: %ID% <br>
+> censys_secret: %SECRET% <br>
+> riddler_username: %EMAIL% <br>
+> riddler_password: %ACCOUNT PASSWORD% <br>
+> virustotal: %APIKEY% <br>
